@@ -1,0 +1,85 @@
+/* Reset */
+body, h1, h2, p, a {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* الخلفية والخط */
+body {
+  background-color: #222;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* الحاوية */
+.container {
+  width: 70%;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #2e2e2e;
+  border: 5px solid #111;
+}
+
+/* العنوان الرئيسي */
+h1 {
+  color: #00ff88;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* الروابط العلوية */
+nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #00ff88;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* About Section */
+.about h2 {
+  color: #00ff88;
+  margin-bottom: 10px;
+}
+
+.about-content {
+  display: flex;
+  gap: 20px;
+}
+
+.about-content p {
+  flex: 1;
+  color: #ddd;
+}
+
+.about-content img {
+  width: 200px;
+  border: 3px solid white;
+  height: auto;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #00ff88;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
